@@ -1,4 +1,4 @@
-# 豆包 / ChatGPT 手柄按住说话桥
+# 豆包 / ChatGPT 手柄语音桥：按住说话、自动发送、停止生成与滚动（Windows / XInput）
 
 这是一个本机外部桥接，不修改豆包、ChatGPT 或 DSH 的程序文件。它只在豆包或 ChatGPT 位于前台时读取同一只 XInput 手柄的 A 键，并通过系统语音输入 + UIA 文本稳定检测 + Enter 实现“按住说话、松手转写、稳定后发送”。
 
@@ -18,7 +18,7 @@
 在 PowerShell 中运行：
 
 ```powershell
-cd "C:\path\to\gamepad-desktop-ptt"
+cd "C:\path\to\doubao-chatgpt-gamepad-voice"
 .\start-bridge.ps1
 ```
 
