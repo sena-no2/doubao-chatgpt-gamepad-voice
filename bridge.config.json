@@ -1,0 +1,39 @@
+{
+  "PollMs": 40,
+  "MinHoldMs": 6000,
+  "MaxHoldMs": 120000,
+  "ReleaseCooldownMs": 450,
+  "TranscriptionTimeoutMs": 14000,
+  "StableTextMs": 750,
+  "AutoSend": true,
+  "DictationMode": "WindowsH",
+  "EnableNavigation": true,
+  "EnableStop": true,
+  "GamepadAButtonMask": 4096,
+  "GamepadBButtonMask": 8192,
+  "DoubaoStopEscapeCount": 2,
+  "ChatGptStopEscapeCount": 1,
+  "StopEscapeIntervalMs": 130,
+  "DpadUpMask": 1,
+  "DpadDownMask": 2,
+  "DpadLeftMask": 4,
+  "DpadRightMask": 8,
+  "NavRepeatInitialMs": 350,
+  "NavRepeatIntervalMs": 180,
+  "DoubaoWheelDelta": 120,
+  "DoubaoWheelTicksPerPage": 7,
+  "DoubaoWheelTickDelayMs": 25,
+  "DoubaoJumpWheelTicks": 25,
+  "ControllerIndexes": [0, 1, 2, 3],
+  "BlockedProcessNames": ["DeepSeek Harness"],
+  "Targets": [
+    {
+      "Kind": "Doubao",
+      "ProcessNames": ["Doubao"]
+    },
+    {
+      "Kind": "ChatGPT",
+      "ProcessNames": ["ChatGPT"]
+    }
+  ]
+}
